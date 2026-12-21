@@ -3,4 +3,4 @@ Es ist ein Fakt geworden, dass selbst die großen Sozialen Netzwerke unserer Zei
 
 Dafür gibt es dann wohl eher Räume wie diesen hier. Ich habe dieses Projekt schon länger irgendwie, unter verschiedenen Domains und Accounts gehabt, aber ich denke es wird mal wieder Zeit etwas einfach auf einen Blog zu schreiben. 
 
-Ich hoffe ihr könnt es irgendwie genießen, ich habe jedenfalls schon ein paar Ideen. Vergesst nicht den Feed zu abbonieren oder so, aber eigentlich ist es mir auch ein bisschen egal. 
+Ich hoffe ihr könnt es irgendwie genießen, ich habe jedenfalls schon ein paar Ideen. Vergesst nicht den Feed zu abonnieren oder so, aber eigentlich ist es mir auch ein bisschen egal. 
