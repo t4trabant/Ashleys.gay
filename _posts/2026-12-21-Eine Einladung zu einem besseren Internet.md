@@ -1,4 +1,3 @@
-title: "Eine Einladung zu einem besseren Internet" date: 2026-21-21
 
 Es ist ein Fakt geworden, dass selbst die großen Sozialen Netzwerke unserer Zeit ihrem eigentlich Abspruch nicht mehr entsprechen. Viele sind zu einer puren Maschinerie für die Beschäftigung geworden, anstatt die Selbstdarstellung, die sie eigentlich als Ziel hatten, kaum noch zu verwirklichen, oder nur für ein paar wenige. 
 
