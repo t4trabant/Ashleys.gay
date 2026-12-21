@@ -1,4 +1,3 @@
 ---
-title: Welcome to my blog!
+title: Hallo! Willkommen auf der Website!
 ---
-Eine Sammlung von allem, was mich interessiert, oder was mich aufregt
